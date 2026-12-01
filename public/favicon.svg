@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .c0 { fill: #c9d0f5 } .c1 { fill: #8d9cec } .c2 { fill: #5a6fe0 } .c3 { fill: #2b44d6 }
+    @media (prefers-color-scheme: dark) {
+      .c0 { fill: #2c3566 } .c1 { fill: #4a5bb8 } .c2 { fill: #6f82f0 } .c3 { fill: #93a4ff }
+    }
+  </style>
+  <rect class="c1" x="1" y="1" width="8.67" height="8.67" rx="2"/>
+  <rect class="c0" x="11.67" y="1" width="8.67" height="8.67" rx="2"/>
+  <rect class="c3" x="22.33" y="1" width="8.67" height="8.67" rx="2"/>
+  <rect class="c2" x="1" y="11.67" width="8.67" height="8.67" rx="2"/>
+  <rect class="c3" x="11.67" y="11.67" width="8.67" height="8.67" rx="2"/>
+  <rect class="c1" x="22.33" y="11.67" width="8.67" height="8.67" rx="2"/>
+  <rect class="c3" x="1" y="22.33" width="8.67" height="8.67" rx="2"/>
+  <rect class="c1" x="11.67" y="22.33" width="8.67" height="8.67" rx="2"/>
+  <rect class="c2" x="22.33" y="22.33" width="8.67" height="8.67" rx="2"/>
+</svg>
