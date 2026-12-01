@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "skills": {
+    "best-practices": {
+      "source": "mobbin/skills",
+      "sourceType": "github",
+      "skillPath": "skills/best-practices/SKILL.md",
+      "computedHash": "fb582c09d260611df97b9059c08ba4c05536dc00db885a278d95aaf3323204ea"
+    },
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "computedHash": "89496d5dd00f4810205f351759594fc2742bf8eea85a2f2b2d1de59f4bd91576"
+    },
+    "plain-writing": {
+      "source": "mobbin/skills",
+      "sourceType": "github",
+      "skillPath": "skills/plain-writing/SKILL.md",
+      "computedHash": "b5e8f34f4551c5f311c340379786622c566e6fa8bbbd47fc6c115027fff38bb4"
+    },
+    "redesign-screen": {
+      "source": "mobbin/skills",
+      "sourceType": "github",
+      "skillPath": "skills/redesign-screen/SKILL.md",
+      "computedHash": "e6ed1107e8079f18c27f7e4d0b9892cd8c374b632d90126d7cb8eae4fa22eda1"
+    },
+    "search": {
+      "source": "mobbin/skills",
+      "sourceType": "github",
+      "skillPath": "skills/search/SKILL.md",
+      "computedHash": "3121fac9e8cd359d5960188e95b4ed0ba66022187877d56d9211dc35ec35299d"
+    },
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "computedHash": "3219a1944e404ffc14d1d9d6aef6dd2e3855b81387ee0a044ccbfe14d34c2357"
+    }
+  }
+}
